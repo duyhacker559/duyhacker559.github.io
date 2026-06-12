@@ -1,17 +1,326 @@
+```html
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Duy Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duy Nguyen | Portfolio</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;
+        }
+
+        body{
+            background:#0f172a;
+            color:#e2e8f0;
+            line-height:1.6;
+        }
+
+        a{
+            color:#38bdf8;
+            text-decoration:none;
+        }
+
+        header{
+            min-height:100vh;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            padding:2rem;
+        }
+
+        .hero{
+            max-width:900px;
+        }
+
+        .hero h1{
+            font-size:4rem;
+            margin-bottom:1rem;
+        }
+
+        .hero p{
+            font-size:1.3rem;
+            color:#94a3b8;
+            margin-bottom:2rem;
+        }
+
+        .btn{
+            display:inline-block;
+            padding:12px 24px;
+            border-radius:8px;
+            background:#38bdf8;
+            color:#0f172a;
+            font-weight:bold;
+            margin:0 10px;
+        }
+
+        section{
+            max-width:1200px;
+            margin:auto;
+            padding:80px 20px;
+        }
+
+        h2{
+            font-size:2.2rem;
+            margin-bottom:30px;
+            text-align:center;
+        }
+
+        .about{
+            text-align:center;
+            max-width:800px;
+            margin:auto;
+            color:#cbd5e1;
+        }
+
+        .skills{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+        }
+
+        .card{
+            background:#1e293b;
+            padding:25px;
+            border-radius:12px;
+        }
+
+        .card h3{
+            margin-bottom:15px;
+            color:#38bdf8;
+        }
+
+        .card ul{
+            padding-left:20px;
+        }
+
+        .projects{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+            gap:25px;
+        }
+
+        .project{
+            background:#1e293b;
+            border-radius:12px;
+            padding:25px;
+        }
+
+        .project h3{
+            color:#38bdf8;
+            margin-bottom:10px;
+        }
+
+        .project p{
+            color:#cbd5e1;
+            margin-bottom:15px;
+        }
+
+        .tags{
+            display:flex;
+            flex-wrap:wrap;
+            gap:10px;
+        }
+
+        .tag{
+            background:#334155;
+            padding:5px 10px;
+            border-radius:20px;
+            font-size:0.9rem;
+        }
+
+        footer{
+            text-align:center;
+            padding:40px;
+            color:#94a3b8;
+        }
+    </style>
 </head>
 <body>
-    <h1>Xin chào, tôi là Duy</h1>
-    <p>Unity Developer | Roblox Developer</p>
 
-    <h2>Dự án</h2>
-    <ul>
-        <li>Game sinh tồn Unity 2D</li>
-        <li>Roblox Multiplayer Game</li>
-        <li>Blog React + NodeJS</li>
-    </ul>
+<header>
+    <div class="hero">
+        <h1>Duy Nguyen</h1>
+        <p>
+            Game Developer • Full Stack Developer • AI Enthusiast
+        </p>
+
+        <a class="btn" href="https://github.com/duyhacker559">
+            GitHub
+        </a>
+
+        <a class="btn" href="#projects">
+            Projects
+        </a>
+    </div>
+</header>
+
+<section>
+    <h2>About Me</h2>
+
+    <div class="about">
+        <p>
+            I am a software developer passionate about game development,
+            full-stack applications, and artificial intelligence.
+            My experience spans Unity, Roblox, React, Node.js,
+            Django, and AI-powered educational systems.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Technical Skills</h2>
+
+    <div class="skills">
+
+        <div class="card">
+            <h3>Game Development</h3>
+            <ul>
+                <li>Unity</li>
+                <li>C#</li>
+                <li>Roblox Studio</li>
+                <li>Lua</li>
+                <li>Multiplayer Systems</li>
+                <li>Pathfinding</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Frontend</h3>
+            <ul>
+                <li>ReactJS</li>
+                <li>JavaScript</li>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Material UI</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Backend</h3>
+            <ul>
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>Django</li>
+                <li>REST API</li>
+                <li>Authentication</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Database & AI</h3>
+            <ul>
+                <li>MySQL</li>
+                <li>PostgreSQL</li>
+                <li>Python</li>
+                <li>Machine Learning</li>
+                <li>Neo4j</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Featured Projects</h2>
+
+    <div class="projects">
+
+        <div class="project">
+            <h3>AI Tutor Learning Platform</h3>
+
+            <p>
+                Educational platform integrating AI tutoring,
+                personalized learning paths, quizzes,
+                and student progress tracking.
+            </p>
+
+            <div class="tags">
+                <span class="tag">React</span>
+                <span class="tag">Django</span>
+                <span class="tag">AI</span>
+            </div>
+        </div>
+
+        <div class="project">
+            <h3>Unity Survival Multiplayer Game</h3>
+
+            <p>
+                Multiplayer survival game with resource gathering,
+                inventory management, enemy AI,
+                and online synchronization.
+            </p>
+
+            <div class="tags">
+                <span class="tag">Unity</span>
+                <span class="tag">C#</span>
+                <span class="tag">Multiplayer</span>
+            </div>
+        </div>
+
+        <div class="project">
+            <h3>Roblox Game Systems</h3>
+
+            <p>
+                Advanced Roblox systems including data persistence,
+                leaderboards, custom avatars,
+                and optimized gameplay mechanics.
+            </p>
+
+            <div class="tags">
+                <span class="tag">Roblox</span>
+                <span class="tag">Lua</span>
+                <span class="tag">DataStore</span>
+            </div>
+        </div>
+
+        <div class="project">
+            <h3>Library Management System</h3>
+
+            <p>
+                Book borrowing management platform with student tracking,
+                return schedules, penalties,
+                and reporting modules.
+            </p>
+
+            <div class="tags">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">MySQL</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>GitHub</h2>
+
+    <div style="text-align:center;">
+        <img
+            src="https://github-readme-stats.vercel.app/api?username=duyhacker559&show_icons=true&theme=dark"
+            alt="GitHub Stats"
+        >
+
+        <br><br>
+
+        <img
+            src="https://github-readme-stats.vercel.app/api/top-langs/?username=duyhacker559&layout=compact&theme=dark"
+            alt="Top Languages"
+        >
+    </div>
+</section>
+
+<footer>
+    <p>
+        © 2026 Duy Nguyen • Built with HTML & CSS
+    </p>
+</footer>
+
 </body>
 </html>
+```
